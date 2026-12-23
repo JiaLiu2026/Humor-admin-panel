@@ -66,7 +66,7 @@ through a non-page entry.
 
 ## Live demo
 
-[humor-admin-panel-one.vercel.app](https://humor-admin-panel-one.vercel.app)
+[humor-admin-panel-one.vercel.app](https://humor-admin-panel-f13e.vercel.app)
 
 Superadmin routes require credentials; the public login page shows the
 Supabase auth flow.
@@ -114,4 +114,4 @@ MIT
 
 ## Author
 
-Jia Luise Liu - Columbia University, Computer Science '26.
+Jia L Liu - Columbia University, Computer Science '26.
