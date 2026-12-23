@@ -60,7 +60,6 @@ through a non-page entry.
 | Diagrams | Mermaid 11 |
 | Deploy | Vercel |
 
-## Screenshot
 
 ## Admin surface
 
