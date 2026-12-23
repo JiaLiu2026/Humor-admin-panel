@@ -62,7 +62,21 @@ through a non-page entry.
 
 ## Screenshot
 
-![Humor Studies admin panel](./screenshot.png)
+## Admin surface
+
+The authenticated admin panel manages 16 data tables backing the
+AlmostCracked.AI humor generation pipeline — users, images, caption
+examples, LLM prompt chains and responses, and access control via
+signup domains and whitelisted emails.
+
+### Dashboard
+![Humor admin dashboard](./screenshot-dashboard.png)
+
+### LLM prompt chain inspection
+![LLM prompt chains](./screenshot-llm-chains.png)
+
+### Domain model
+![Domain model](./screenshot-domain-model.png)
 
 ## Live demo
 
